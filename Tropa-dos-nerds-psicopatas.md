@@ -30,3 +30,6 @@ O app será um wiki sobre os personagens
 Falando sobre suas características, tanto físicas quanto personalidade
 
 ----------------------------------------
+Cenas
+
+1ª- Laura encontra debaixo de uma mesa anotações de Dora em um caderno, demonstrando sua obsessão por Eduardo
