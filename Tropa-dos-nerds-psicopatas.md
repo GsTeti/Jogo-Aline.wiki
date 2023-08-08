@@ -22,3 +22,8 @@ Será preciso fugir dos alunos, funcionários e diretora.
 Controlando Laura, você precisará descobrir qual dos seus amigos passou dos limites interagindo com os objetos e prestando atenção nos diálogos
 
 ----------------------------------------
+Mobile
+
+O app será um wiki sobre os personagens
+Falando sobre suas características, tanto físicas quando personalidade
+----------------------------------------
