@@ -37,3 +37,5 @@ Cenas
 -Encontrar anotações de Dora debaixo de uma mesa, na qual demonstram sua obsessão por Eduardo
 
 -Encontrar um chapéu branco próximo da sala de limpeza
+
+----------------------------------------
