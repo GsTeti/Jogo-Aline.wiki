@@ -4,6 +4,8 @@ Smooth Criminal x A Sociedade dos Nerds Psicóticos
 
 • Jogo de suspense e mistério 
 
+• Classificação indicativa: 14 anos 
+
 • Inspirações:
 Ao oni
 Castelo Mogeko
