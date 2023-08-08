@@ -13,6 +13,7 @@ Etc
 -----------------------------------------
 
 • Um grupo de amigos estranhos composto por Laura, Emily, Marcos, Beatriz e Dora estão em mais um dia comum na escola quando um corpo é encontrado na sala de limpeza.
+
 Era Eduardo, um garoto relativamente popular e adorado no colégio.
 
 Se inicia um medo e desconfiança pois, "só pode ter sido os excluídos", e então, ocorre uma perseguição.
@@ -25,6 +26,7 @@ Controlando Laura, você precisará descobrir qual dos seus amigos passou dos li
 Mobile
 
 O app será um wiki sobre os personagens
-Falando sobre suas características, tanto físicas quando personalidade
+
+Falando sobre suas características, tanto físicas quanto personalidade
 
 ----------------------------------------
