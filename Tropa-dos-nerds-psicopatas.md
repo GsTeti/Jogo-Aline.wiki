@@ -26,4 +26,5 @@ Mobile
 
 O app será um wiki sobre os personagens
 Falando sobre suas características, tanto físicas quando personalidade
+
 ----------------------------------------
