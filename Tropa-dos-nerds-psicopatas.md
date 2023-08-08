@@ -24,3 +24,7 @@ Controlando Laura, você precisará descobrir qual dos seus amigos passou dos li
 ----------------------------------------
 Mobile
 
+O app será um wiki sobre os personagens
+Falando sobre suas características, tanto físicas quando personalidade
+
+----------------------------------------
