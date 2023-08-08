@@ -32,4 +32,8 @@ Falando sobre suas características, tanto físicas quanto personalidade
 ----------------------------------------
 Cenas
 
-1ª- Laura encontra debaixo de uma mesa anotações de Dora em um caderno, demonstrando sua obsessão por Eduardo
+-Menu
+
+-Encontrar anotações de Dora debaixo de uma mesa, na qual demonstram sua obsessão por Eduardo
+
+-Encontrar um chapéu branco próximo da sala de limpeza
