@@ -22,7 +22,7 @@ Omori
 
 Doki Doki Literature Club
 
-![](https://media.tenor.com/CkUXnAoOwUoAAAAC/monika-glitch.gif)
+![](https://i.pinimg.com/originals/51/73/c0/5173c06ae14d7b7ee01456bd56bdb49d.jpg)
 
 -----------------------------------------
 
