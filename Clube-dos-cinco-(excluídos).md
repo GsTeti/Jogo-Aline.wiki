@@ -1,4 +1,4 @@
-• Músicas:
+• Músicas
 
 Smooth Criminal - Michael Jackson
 
@@ -12,7 +12,7 @@ A Sociedade dos Nerds Psicóticos - Kamaitachi
 
 -----------------------------------------
 
-• Inspirações:
+• Inspirações
 
 Ao oni
 
@@ -32,32 +32,28 @@ Doki Doki Literature Club
 
 -----------------------------------------
 
-• História:
+• História
 
 Um grupo de amigos estranhos composto por Laura, Emily, Marcos, Beatriz e Dora estão em mais um dia comum na escola quando um corpo é encontrado na sala de limpeza.
 
-Era Eduardo, um garoto relativamente popular e adorado no colégio.
+Era Eduardo, um garoto popular e adorado no colégio.
 
-Se inicia um medo e desconfiança pois, "só pode ter sido os excluídos", e então, ocorre uma perseguição.
+Um medo e desconfiança se inicia: "só podem ter sido os excluídos". Então, começa uma perseguição a eles.
 
 Será preciso fugir dos alunos, funcionários e diretora.
 
 Controlando Laura, você precisará descobrir qual dos seus amigos passou dos limites interagindo com os objetos e prestando atenção nos diálogos
 
 ----------------------------------------
-Mobile
+• Mobile
 
-O app será um wiki sobre os personagens
-
-Falando sobre suas características, tanto físicas quanto personalidade
+O aplicativo será uma wiki sobre os personagens, falando sobre suas características, tanto físicas quanto personalidade.
 
 ----------------------------------------
-Cenas
+• Cenas
 
--Menu
+O jogador terá que explorar as salas do colégio a procura de pistas e objetos que possam relevar o possível assassino.
 
--Encontrar anotações de Dora debaixo de uma mesa, na qual demonstram sua obsessão por Eduardo
 
--Encontrar um chapéu branco próximo da sala de limpeza
 
 ----------------------------------------
