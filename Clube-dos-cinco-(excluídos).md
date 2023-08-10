@@ -7,7 +7,11 @@ Smooth Criminal x A Sociedade dos Nerds Psicóticos
 • Classificação indicativa: 14 anos 
 
 • Inspirações:
+
 Ao oni
+
+![](https://img.itch.zone/aW1nLzkxNDg5MzYucG5n/350x196%23cm/gdMImz.png)
+
 Castelo Mogeko
 Omori
 Etc
