@@ -10,6 +10,8 @@ A Sociedade dos Nerds Psicóticos - Kamaitachi
 
 • Classificação indicativa: 14 anos 
 
+-----------------------------------------
+
 • Inspirações:
 
 Ao oni
@@ -30,7 +32,9 @@ Doki Doki Literature Club
 
 -----------------------------------------
 
-• Um grupo de amigos estranhos composto por Laura, Emily, Marcos, Beatriz e Dora estão em mais um dia comum na escola quando um corpo é encontrado na sala de limpeza.
+• História:
+
+Um grupo de amigos estranhos composto por Laura, Emily, Marcos, Beatriz e Dora estão em mais um dia comum na escola quando um corpo é encontrado na sala de limpeza.
 
 Era Eduardo, um garoto relativamente popular e adorado no colégio.
 
