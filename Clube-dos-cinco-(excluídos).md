@@ -13,8 +13,16 @@ Ao oni
 ![](https://img.itch.zone/aW1nLzkxNDg5MzYucG5n/350x196%23cm/gdMImz.png)
 
 Castelo Mogeko
+
+![](https://4.bp.blogspot.com/-3O2P_kLLe-A/V_A5pc2-XmI/AAAAAAAAD2Y/qZ026Gy57tcS08Couy4kIh3XmB2sK1u8QCLcB/s1600/gfjfgj.png)
+
 Omori
-Etc
+
+![](https://miro.medium.com/v2/resize:fit:1200/1*yi98ePcZssyxDE5IkUqFLw.jpeg)
+
+Doki Doki Literature Club
+
+![](https://media.tenor.com/CkUXnAoOwUoAAAAC/monika-glitch.gif)
 
 -----------------------------------------
 
