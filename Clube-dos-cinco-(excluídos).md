@@ -1,4 +1,7 @@
-Smooth Criminal x A Sociedade dos Nerds Psicóticos
+• Músicas:
+
+Smooth Criminal - Michael Jackson
+A Sociedade dos Nerds Psicóticos - Kamaitachi
 
 -----------------------------------------
 
